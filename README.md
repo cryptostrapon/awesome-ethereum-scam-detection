@@ -70,7 +70,6 @@ Open data on confirmed scams, useful for research, ML training, and replication.
 - [The DAO Hack Database](https://medium.com/coinmonks/dao-hacks-explained) - Historical record of DeFi exploits (broader than just scams).
 - [crypto-scam-glossary](https://github.com/cryptostrapon/crypto-scam-glossary) - Open glossary of crypto scam vectors, with mechanics, red flags and recovery steps.
 
-
 ## Articles & Research
 
 - [Why we built RektRadar](https://rektradar.io/blog/posts/why-we-built-rektradar/) - Manifesto on real-time scam detection.
